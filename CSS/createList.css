@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+body {
+  background-color: #482fdc;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #482fdc;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+.container {
+  background: #fff;
+  padding: 35px;
+  height: auto;
+  width: 580px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+ 
+
+}
+
+
+input {
+  width: 74%;
+  padding: 12px ;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+  
+}
+input:focus {
+  border-color: #ea6cd7;
+  outline: none;
+  box-shadow: 0 0 5px rgba(99, 102, 241, 0.4);
+}
+
+
+  .btn {background-image: linear-gradient(to right, #314755 0%, #26a0da  51%, #314755  100%)}
+
+  .btn:hover {  
+    background-position: right center; /* change the direction of the change here */
+    color: #fff;
+    text-decoration: none;
+  }
+         
+         
+  .btn {
+    background-size: 200% auto;
+    box-shadow: 0 0 20px #eee;
+    width: 25%;
+    font-weight: bold;
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+ul {
+    padding: 0;
+    margin-top: 10px;
+}
+
+ul > li {
+    list-style: none;
+    background-color: #edf2f3;
+    border-radius: 10px;
+    padding: 8px 1px;
+    margin-bottom: 8px;
+    min-height: 35px;
+    display: flex;
+    align-items: center;
+    border-left: 3px solid #f961ad;
+
+    display: flex;
+    justify-content: space-between;
+
+    transition: 0.3s;
+
+}
+ul > li> .btn{
+  margin-left: 6px;
+  background-size: 200% auto;
+  box-shadow: 0 0 20px #eee;
+  width: 25%;
+  font-weight: bold;
+  padding: 12px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+span{
+  width: 50%;
+}
+
